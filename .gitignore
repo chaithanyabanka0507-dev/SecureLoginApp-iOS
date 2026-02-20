@@ -1,0 +1,9 @@
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+xcdebugger/
+.DS_Store

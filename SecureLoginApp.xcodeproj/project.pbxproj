@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9429A5AB2F47E2ED005F29CC /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 9429A5AA2F47E2D8005F29CC /* .gitignore */; };
+		949B9DD42F47D2DB005835A8 /* Readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 949B9DD32F47D2D2005835A8 /* Readme.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		946A60AD2F315B7B00F963DC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +29,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		9429A5AA2F47E2D8005F29CC /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		946A609F2F315B7900F963DC /* SecureLoginApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecureLoginApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		946A60AC2F315B7B00F963DC /* SecureLoginAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SecureLoginAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		946A60B62F315B7B00F963DC /* SecureLoginAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SecureLoginAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		949B9DD32F47D2D2005835A8 /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -43,6 +50,36 @@
 		946A60B92F315B7B00F963DC /* SecureLoginAppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SecureLoginAppUITests;
+			sourceTree = "<group>";
+		};
+		946A60CA2F315C3D00F963DC /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		946A60CB2F315C5100F963DC /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		946A60CC2F315C5D00F963DC /* Utilities */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		946A60CD2F315C6600F963DC /* ViewModels */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		946A60CE2F315C7000F963DC /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		946A60E32F31619000F963DC /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +112,14 @@
 		946A60962F315B7900F963DC = {
 			isa = PBXGroup;
 			children = (
+				9429A5AA2F47E2D8005F29CC /* .gitignore */,
+				949B9DD32F47D2D2005835A8 /* Readme.md */,
+				946A60E32F31619000F963DC /* Resources */,
+				946A60CE2F315C7000F963DC /* Views */,
+				946A60CD2F315C6600F963DC /* ViewModels */,
+				946A60CC2F315C5D00F963DC /* Utilities */,
+				946A60CB2F315C5100F963DC /* Services */,
+				946A60CA2F315C3D00F963DC /* Models */,
 				946A60A12F315B7900F963DC /* SecureLoginApp */,
 				946A60AF2F315B7B00F963DC /* SecureLoginAppTests */,
 				946A60B92F315B7B00F963DC /* SecureLoginAppUITests */,
@@ -109,6 +154,12 @@
 			);
 			fileSystemSynchronizedGroups = (
 				946A60A12F315B7900F963DC /* SecureLoginApp */,
+				946A60CA2F315C3D00F963DC /* Models */,
+				946A60CB2F315C5100F963DC /* Services */,
+				946A60CC2F315C5D00F963DC /* Utilities */,
+				946A60CD2F315C6600F963DC /* ViewModels */,
+				946A60CE2F315C7000F963DC /* Views */,
+				946A60E32F31619000F963DC /* Resources */,
 			);
 			name = SecureLoginApp;
 			packageProductDependencies = (
@@ -212,6 +263,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9429A5AB2F47E2ED005F29CC /* .gitignore in Resources */,
+				949B9DD42F47D2DB005835A8 /* Readme.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -325,6 +378,7 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -379,6 +433,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;

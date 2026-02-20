@@ -1,17 +1,47 @@
-//
-//  SecureLoginAppApp.swift
-//  SecureLoginApp
-//
-//  Created by Harish Mallela on 02/02/2026.
-//
 
 import SwiftUI
 
 @main
 struct SecureLoginAppApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
+    @State private var isLoggedIn: Bool = false
+    
+    init() {
+            if CommandLine.arguments.contains("--uitesting-reset") {
+                // Clear persisted state for UI tests
+                KeychainManager.clearToken()
+                UserDefaults.standard.removeObject(forKey: "lockout_until")
+            }
         }
-    }
+
+       var body: some Scene {
+           WindowGroup {
+               if isLoggedIn {
+                   WelcomeScreen {
+                       // Logout
+                       isLoggedIn = false
+                   }
+               } else {
+                   AuthScreen(
+                       viewModel: makeAuthViewModel(),
+                       onLoginSuccess: {
+                           isLoggedIn = true
+                       }
+                   )
+               }
+           }
+       }
+
+       // MARK: - Dependency Wiring
+
+       private func makeAuthViewModel() -> AuthViewModel {
+           let authService = AuthService()
+           let networkMonitor = NetworkMonitor()
+           let timeProvider = SystemTimeProvider()
+
+           return AuthViewModel(
+               authService: authService,
+               networkMonitor: networkMonitor,
+               timeProvider: timeProvider
+           )
+       }
 }
